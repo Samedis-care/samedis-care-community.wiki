@@ -48,7 +48,7 @@ The `operator` field determines how multiple conditions are combined.
 ## Applying Gridfilters
 To apply Gridfilters, you can include them as a query parameter in the API URL. Here's an example:
 ```url
-/api/v4/TENANT_ID/inventories?gridfilter={"updated_at":{"filterType":"date","type":"greaterThan","dateFrom":"2022-12-31T12:00:00.000Z"}}
+/api/v4/tenants/TENANT_ID/inventories?gridfilter={"updated_at":{"filterType":"date","type":"greaterThan","dateFrom":"2022-12-31T12:00:00.000Z"}}
 ```
 
 In this example, the `gridfilter` parameter is used to filter the `inventories` endpoint of the `TENANT_ID` tenant. The filter applied is based on the `updated_at` field, where the date is greater than "2022-12-31T12:00:00.000Z".
