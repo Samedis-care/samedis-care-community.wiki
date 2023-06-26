@@ -7,7 +7,9 @@ Welcome to the Samedis.care Wiki, your go-to resource for information and docume
 
 - [API Authentication](https://github.com/Samedis-care/samedis-care-community/wiki/02---API-Authentication): Understand the authentication mechanisms and security considerations when accessing our API. This page provides insights into obtaining and refreshing Bearer tokens and ensuring secure access to our resources.
 
-- [API Versions](https://github.com/Samedis-care/samedis-care-community/wiki/05---API-Versions): Discover the available API versions and their corresponding upgrade guides. This page outlines the sunset dates for older versions and emphasizes the importance of staying up-to-date with the latest API version.
+- [API Gridfilter](https://github.com/Samedis-care/samedis-care-community/wiki/03---API-Gridfilter): Discover how to leverage grid filtering capabilities in our API to retrieve and filter data efficiently. This page explains the usage of gridfilters to constrain fields included in the API response using a variety of filters and conditions.
+
+- [API Versions](https://github.com/Samedis-care/samedis-care-community/wiki/05---API-Versions): Explore the different versions of our API and their respective upgrade guides. This page outlines the sunset dates for older versions and emphasizes the importance of staying up-to-date with the latest API version.
 
 - [Latest API Migration Guide (v4)](https://github.com/Samedis-care/samedis-care-community/wiki/API-Upgrade-Guide-(v4)): If you're currently using an older API version and planning to upgrade to the latest version (v4), this guide will provide you with step-by-step instructions and considerations for a smooth migration.
 
