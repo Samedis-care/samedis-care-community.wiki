@@ -25,6 +25,8 @@ For detailed guidance on upgrading to a new API version, please refer to the **U
 ## Authentication and Authorization
 Our REST API employs authentication and authorization mechanisms to ensure secure access and protect sensitive data. Depending on the endpoint and the functionality being accessed, different authentication methods might be required. The Swagger documentation provides information about the authentication requirements for each endpoint.
 
+For detailed information on how to authenticate your application, please refer to the **Authentication** section of this wiki.
+
 ## Rate Limiting
 To maintain the stability and availability of our services, our REST API applies rate limiting. This means that the API enforces a maximum number of requests that can be made within a certain time period. If the rate limit is exceeded, the API may respond with an appropriate error message, and subsequent requests will be temporarily blocked.
 
