@@ -48,7 +48,7 @@ The `operator` field determines how multiple conditions are combined.
 ## Applying Gridfilters
 To apply Gridfilters, you can include them as a query parameter in the API URL. Here's an example:
 ```url
-/api/v4/tenants/TENANT_ID/inventories?gridfilter={"updated_at":{"filterType":"date","type":"greaterThan","dateFrom":"2022-12-31T12:00:00.000Z"}}
+/api/v4/TENANT_ID/inventories?gridfilter={"updated_at":{"filterType":"date","type":"greaterThan","dateFrom":"2022-12-31T12:00:00.000Z"}}
 ```
 
 In this example, the `gridfilter` parameter is used to filter the `inventories` endpoint of the `TENANT_ID` tenant. The filter applied is based on the `updated_at` field, where the date is greater than "2022-12-31T12:00:00.000Z".
@@ -56,67 +56,67 @@ In this example, the `gridfilter` parameter is used to filter the `inventories` 
 ## Example with usage of different filter types and conditions:
 
 ```json
- {
-   "created_at":{
-     "filterType":"date",
-     "type":"inRange",
-     "dateFrom":"2019-03-31",
-     "dateTo":"2019-07-31"
-   },
-   "sign_in_count":{
-     "condition1":{
-       "filterType":"number",
-       "type":"inRange",
-       "filter":0,
-       "filterTo":1000000
-     },
-     "condition2":{
-       "filterType":"number",
-       "type":"notEqual",
-       "filter":"666.777"
-     },
-     "filterType":"number",
-     "operator":"AND"
-   },
-   "email":{
-     "condition1":{
-       "filterType":"text",
-       "type":"contains",
-       "filter":"gmail.com"
-     },
-     "condition2":{
-       "filterType":"text",
-       "type":"equals",
-       "filter":"tdouglas@domain.local"
-     },
-     "filterType":"text",
-     "operator":"OR"
-   },
-   "first_name":{
-     "condition1":{
-       "filterType":"text",
-       "type":"endsWith",
-       "filter":"gan"
-     },
-     "condition2":{
-       "filterType":"text",
-       "type":"startsWith",
-       "filter":"Te"
-     },
-     "filterType":"text",
-     "operator":"AND"
-   },
-   "last_name":{
-     "filterType":"text",
-     "type":"notContains",
-     "filter":"Brakus"
-   },
-   "active": {
-     "filterType": "bool",
-     "type": "equals",
-     "filter": true
-   }
- }
+{
+  "created_at": {
+    "filterType": "date",
+    "type": "inRange",
+    "dateFrom": "2019-03-31",
+    "dateTo": "2019-07-31"
+  },
+  "sign_in_count": {
+    "condition1": {
+      "filterType": "number",
+      "type": "inRange",
+      "filter": 0,
+      "filterTo": 1000000
+    },
+    "condition2": {
+      "filterType": "number",
+      "type": "notEqual",
+      "filter": "666.777"
+    },
+    "filterType": "number",
+    "operator": "AND"
+  },
+  "email": {
+    "condition1": {
+      "filterType": "text",
+      "type": "contains",
+      "filter": "gmail.com"
+    },
+    "condition2": {
+      "filterType": "text",
+      "type": "equals",
+      "filter": "tdouglas@domain.local"
+    },
+    "filterType": "text",
+    "operator": "OR"
+  },
+  "first_name": {
+    "condition1": {
+      "filterType": "text",
+      "type": "endsWith",
+      "filter": "gan"
+    },
+    "condition2": {
+      "filterType": "text",
+      "type": "startsWith",
+      "filter": "Te"
+    },
+    "filterType": "text",
+    "operator": "AND"
+  },
+  "last_name": {
+    "filterType": "text",
+    "type": "notContains",
+    "filter": "Brakus"
+  },
+  "active": {
+    "filterType": "bool",
+    "type": "equals",
+    "filter": true
+  }
+}
 ```
 
 
