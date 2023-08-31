@@ -22,7 +22,7 @@ To ensure a smooth transition and provide compatibility across different version
 
 ### v4
 
-- Upgrade Guide: [v4 Upgrade Guide](link_to_v4_upgrade_guide)
+- Upgrade Guide: [v4 Upgrade Guide](https://github.com/Samedis-care/samedis-care-community/wiki/API-Upgrade-Guide-(v4))
 - Sunset Date: -
 
 ## Sunsetting
