@@ -3,22 +3,94 @@
 ## Introduction
 Authentication is an essential aspect of accessing and securing resources in the Samedis.care API. We utilize Bearer tokens provided by our Identity Management solution to ensure secure and authorized access to our API endpoints. This page provides an overview of the authentication process and important details regarding token acquisition and refreshing.
 
-## Obtaining a Bearer Token
-To obtain a Bearer authentication token for your users, you need to redirect them to the Identity Management login page: `https://ident.services/login/{APP_NAME}`. The login page accepts the following optional query parameters:
+## Obtaining a Bearer Token through API
+To obtain a Bearer token for API usage, you can send a POST request to the following URL:
 
-- `redirect_host`: The target redirection URL, such as `https://my-app/user/visited/this/without/session`. The target hostname is validated against a whitelist. If the supplied hostname is not on the whitelist, the user is redirected to the domain linked with your application.
+```http
+POST https://ident.services/api/v1/samedis-care/oauth/token
+```
 
-After the user logs in, they are redirected to `/authenticated` on your site. The following parameters are passed as an anchor (accessible via `window.location.hash` in your frontend):
+Include the following JSON payload in the request body:
 
-- `token` (string): The user's Bearer token.
-- `token_expire` (Unix Timestamp in milliseconds): The expiration date of the token.
-- `refresh_token` (string): Token used to obtain a new Bearer token.
-- `remember_me` (boolean): Indicates whether the user has checked "remember me." If true, you should persist the token, `token_expire`, and `refresh_token`. Otherwise, you should store them as client-side cookies to remove them when the user closes their browser.
-- `redirect_path` (string, may be empty): The pathname of the URL passed to the login site as `redirect_host`, such as `/user/visited/this/without/session`.
-- `invite_token` (string, may be empty): User invitation token (if the login comes from an invite email).
+```json
+{
+    "grant_type": "password",
+    "email": "{{SAMEDIS_USER}}",
+    "password": "{{SAMEDIS_PASSWORD}}"
+}
+```
+
+### Response Format
+Upon a successful request, you will receive a JSON response similar to the following:
+
+```json
+{
+    "data": {
+        "id": "{{USER_ID}}",
+        "type": "user",
+        "attributes": {
+            "id": "{{USER_ID}}",
+            "email": "{{USER_EMAIL}}",
+            // ... additional user attributes
+        }
+    },
+    "meta": {
+        "msg": {
+            "success": true
+        },
+        "token": "{{BEARER_TOKEN}}",
+        "refresh_token": "{{REFRESH_TOKEN}}",
+        "expires_in": {{TOKEN_EXPIRATION_IN_SECONDS}},
+        "redirect_url": "{{REDIRECT_URL}}",
+        "app": "samedis-care",
+        // ... additional metadata
+    }
+}
+```
 
 ## Refreshing the Bearer Token
-To refresh the Bearer token using a `refresh_token`, please refer to the API documentation for the following endpoint: `/api/v1/{APP_NAME}/oauth/token`. The API documentation provides detailed instructions and examples on how to utilize the refresh token to obtain a new Bearer token.
+To refresh a Bearer token, send a POST request to the following URL:
+
+```http
+POST https://ident.services/api/v1/samedis-care/oauth/token
+```
+
+Include the following JSON payload in the request body:
+
+```json
+{
+    "grant_type": "refresh_token",
+    "refresh_token": "{{REFRESH_TOKEN}}"
+}
+```
+
+### Response Format for Refreshing Token
+Upon successfully refreshing the token, you will receive a JSON response similar to the one for obtaining a new Bearer token:
+
+```json
+{
+    "data": {
+        "id": "{{USER_ID}}",
+        "type": "user",
+        "attributes": {
+            "id": "{{USER_ID}}",
+            "email": "{{USER_EMAIL}}",
+            // ... additional user attributes
+        }
+    },
+    "meta": {
+        "msg": {
+            "success": true
+        },
+        "token": "{{NEW_BEARER_TOKEN}}",
+        "refresh_token": "{{NEW_REFRESH_TOKEN}}",
+        "expires_in": {{NEW_TOKEN_EXPIRATION_IN_SECONDS}},
+        "redirect_url": "{{REDIRECT_URL}}",
+        "app": "samedis-care",
+        // ... additional metadata
+    }
+}
+```
 
 ## Identity Management Swagger Documentation
 For further information and specific details about the Identity Management solution and its integration with our API, you can refer to the Swagger documentation available at [https://ident.services/api-docs/](https://ident.services/api-docs/). The Swagger documentation provides comprehensive information about the available endpoints, request/response schemas, and other relevant details related to Identity Management.
