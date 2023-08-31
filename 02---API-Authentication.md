@@ -92,6 +92,15 @@ Upon successfully refreshing the token, you will receive a JSON response similar
 }
 ```
 
+## Example Usage: Accessing API with Bearer Token
+To access the Samedis.care API using the obtained Bearer token, you can use the following `curl` command as an example:
+
+```bash
+curl --location 'https://samedis.care/api/v4/get_current_user' --header 'Authorization: Bearer {{BEARER_TOKEN}}'
+```
+
+Replace `{{BEARER_TOKEN}}` with the actual Bearer token you've obtained.
+
 ## Identity Management Swagger Documentation
 For further information and specific details about the Identity Management solution and its integration with our API, you can refer to the Swagger documentation available at [https://ident.services/api-docs/](https://ident.services/api-docs/). The Swagger documentation provides comprehensive information about the available endpoints, request/response schemas, and other relevant details related to Identity Management.
 
