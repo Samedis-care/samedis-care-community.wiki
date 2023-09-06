@@ -19,13 +19,13 @@ We follow a versioning scheme for our API to ensure backward compatibility while
 
 All previous API endpoints are still available in the new versions, ensuring that existing integrations and applications can continue to function without disruption. By incrementing the version number, we provide clarity and transparency regarding the API changes and help developers manage the transition to newer versions.
 
-For detailed guidance on upgrading to a new API version, please refer to the **Upgrade Guide** section of this wiki.
+For detailed guidance on upgrading to a new API version, please refer to the [API Versions](https://github.com/Samedis-care/samedis-care-community/wiki/05---API-Versions) section of this wiki and follow the according Upgrade Guide.
 
 
 ## Authentication and Authorization
 Our REST API employs authentication and authorization mechanisms to ensure secure access and protect sensitive data. Depending on the endpoint and the functionality being accessed, different authentication methods might be required. The Swagger documentation provides information about the authentication requirements for each endpoint.
 
-For detailed information on how to authenticate your application, please refer to the **Authentication** section of this wiki.
+For detailed information on how to authenticate your application, please refer to the [Authentication](https://github.com/Samedis-care/samedis-care-community/wiki/02---API-Authentication) section of this wiki.
 
 ## Rate Limiting
 To maintain the stability and availability of our services, our REST API applies rate limiting. This means that the API enforces a maximum number of requests that can be made within a certain time period. If the rate limit is exceeded, the API may respond with an appropriate error message, and subsequent requests will be temporarily blocked.
