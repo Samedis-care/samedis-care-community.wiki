@@ -24,41 +24,41 @@ Please update your requests accordingly to avoid any errors.
 Previously, some filter parameters used the plural form, while others used the singular form. To improve consistency, all filters which support multiple values (separated by `,`) were pluralized.
 
 List of filters for each endpoint:
-| File | Filter Type |
+| Endpoint | Filter Type |
 |------|-------------|
-| ./device_models_controller.rb | device_type_ids, manufacturer_ids |
-| ./tenants/device_models_controller.rb | scope, risk_level, device_type_ids, manufacturer_ids, team_ids, department_ids, device_location_ids |
-| ./tenants/training_reports_controller.rb | team_id, device_model_id |
-| ./tenants/inventories_controller.rb | status, no_medical_device, ownership, device_type_ids, manufacturer_ids |
-| ./tenants/dashboard_calendar_controller.rb | status |
-| ./tenants/departments_controller.rb | is_active |
-| ./tenants/training_matrix_controller.rb | staff_ids, team_ids, device_model_ids, inventory_team_ids, inventory_ids, department_ids, device_location_ids |
-| ./tenants/incidents_controller.rb | status |
-| ./tenants/teams_controller.rb | type, types |
-| ./tenants/manufacturers_controller.rb | with_public |
-| ./tenants/employee_briefings_controller.rb | status |
-| ./tenants/device_types_controller.rb | scope |
-| ./tenants/trainings_controller.rb | status |
-| ./tenants/device_models/security_messages_controller.rb | status |
-| ./tenants/device_models/trainings_controller.rb | status |
-| ./tenants/device_locations_controller.rb | is_active |
-| ./tenants/access_control/invites_controller.rb | is_valid |
-| ./tenants/training_devices_controller.rb | team_ids, device_location_ids, department_ids, has_briefings, risk_level |
-| ./tenants/staffs_controller.rb | team_ids, status, ident_user_id, briefed_device_model_ids |
-| ./tenants/mdm/contacts_controller.rb | contact_type, ident_user_id |
-| ./tenants/plans_controller.rb | with_custom |
-| ./tenants/inventories/issues_controller.rb | issue_type, status |
-| ./tenants/supporter_incidents_controller.rb | status |
-| ./tenants/audit_reports_controller.rb | device_model_id |
-| ./tenants/issues_controller.rb | issue_type, status |
-| ./tenants/ima_controller.rb | consumable |
-| ./tenants/contacts_controller.rb | status, contact_types, ident_user_id |
-| ./my/device_models_controller.rb | risk_level, device_type_ids, manufacturer_ids, team_ids, department_ids, device_location_ids, tenant_ids |
-| ./my/departments_controller.rb | is_active |
-| ./my/incidents_controller.rb | status |
-| ./my/used_device_models_controller.rb | risk_level, device_type_ids, manufacturer_ids, team_ids, department_ids, device_location_ids, tenant_ids, has_training, has_training_type |
-| ./my/trainings_controller.rb | status |
-| ./my/device_locations_controller.rb | is_active |
+| /api/v4/device_models | device_type_ids, manufacturer_ids |
+| /api/v4/tenants/:tenant_id/device_models | scope, risk_level, device_type_ids, manufacturer_ids, team_ids, department_ids, device_location_ids |
+| /api/v4/tenants/:tenant_id/training_reports | team_id, device_model_id |
+| /api/v4/tenants/:tenant_id/inventories | status, no_medical_device, ownership, device_type_ids, manufacturer_ids |
+| /api/v4/tenants/:tenant_id/dashboard_calendar | status |
+| /api/v4/tenants/:tenant_id/departments | is_active |
+| /api/v4/tenants/:tenant_id/training_matrix | staff_ids, team_ids, device_model_ids, inventory_team_ids, inventory_ids, department_ids, device_location_ids |
+| /api/v4/tenants/:tenant_id/incidents | status |
+| /api/v4/tenants/:tenant_id/teams | type, types |
+| /api/v4/tenants/:tenant_id/manufacturers | with_public |
+| /api/v4/tenants/:tenant_id/employee_briefings | status |
+| /api/v4/tenants/:tenant_id/device_types | scope |
+| /api/v4/tenants/:tenant_id/trainings | status |
+| /api/v4/tenants/:tenant_id/device_models/security_messages | status |
+| /api/v4/tenants/:tenant_id/device_models/trainings | status |
+| /api/v4/tenants/:tenant_id/device_locations | is_active |
+| /api/v4/tenants/:tenant_id/access_control/invites | is_valid |
+| /api/v4/tenants/:tenant_id/training_devices | team_ids, device_location_ids, department_ids, has_briefings, risk_level |
+| /api/v4/tenants/:tenant_id/staffs | team_ids, status, ident_user_id, briefed_device_model_ids |
+| /api/v4/tenants/:tenant_id/mdm/contacts | contact_type, ident_user_id |
+| /api/v4/tenants/:tenant_id/plans | with_custom |
+| /api/v4/tenants/:tenant_id/inventories/iss.rb | issue_type, status |
+| /api/v4/tenants/:tenant_id/supporter_incidents | status |
+| /api/v4/tenants/:tenant_id/audit_reports | device_model_id |
+| /api/v4/tenants/:tenant_id/issues | issue_type, status |
+| /api/v4/tenants/:tenant_id/ima | consumable |
+| /api/v4/tenants/:tenant_id/contacts | status, contact_types, ident_user_id |
+| /api/v4/my/device_models | risk_level, device_type_ids, manufacturer_ids, team_ids, department_ids, device_location_ids, tenant_ids |
+| /api/v4/my/departments | is_active |
+| /api/v4/my/incidents | status |
+| /api/v4/my/used_device_models | risk_level, device_type_ids, manufacturer_ids, team_ids, department_ids, device_location_ids, tenant_ids, has_training, has_training_type |
+| /api/v4/my/trainings | status |
+| /api/v4/my/device_locations | is_active |
 
 Please update your API requests to use the new filter parameter names to avoid any errors.
 
