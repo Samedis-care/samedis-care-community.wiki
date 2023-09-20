@@ -39,15 +39,15 @@ List of filters for each endpoint:
 | /api/v4/tenants/:tenant_id/employee_briefings | status |
 | /api/v4/tenants/:tenant_id/device_types | scope |
 | /api/v4/tenants/:tenant_id/trainings | status |
-| /api/v4/tenants/:tenant_id/device_models/security_messages | status |
-| /api/v4/tenants/:tenant_id/device_models/trainings | status |
+| /api/v4/tenants/:tenant_id/device_models/:device_model_id/security_messages | status |
+| /api/v4/tenants/:tenant_id/device_models/:device_model_id/trainings | status |
 | /api/v4/tenants/:tenant_id/device_locations | is_active |
 | /api/v4/tenants/:tenant_id/access_control/invites | is_valid |
 | /api/v4/tenants/:tenant_id/training_devices | team_ids, device_location_ids, department_ids, has_briefings, risk_level |
 | /api/v4/tenants/:tenant_id/staffs | team_ids, status, ident_user_id, briefed_device_model_ids |
 | /api/v4/tenants/:tenant_id/mdm/contacts | contact_type, ident_user_id |
 | /api/v4/tenants/:tenant_id/plans | with_custom |
-| /api/v4/tenants/:tenant_id/inventories/iss.rb | issue_type, status |
+| /api/v4/tenants/:tenant_id/inventories/:inventory_id/issues | issue_type, status |
 | /api/v4/tenants/:tenant_id/supporter_incidents | status |
 | /api/v4/tenants/:tenant_id/audit_reports | device_model_id |
 | /api/v4/tenants/:tenant_id/issues | issue_type, status |
