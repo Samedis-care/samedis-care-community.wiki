@@ -26,6 +26,10 @@ For the remaining filter types, the conditions depend on the field type specifie
   - **inRange**: Filters numerical fields within the specified range.
   - **notEqual**: Filters numerical fields that are not equal to the specified value.
 
+- **object_id**: Used for ObjectId fields.
+  - **in_set**: Filters for ids (string values casted to ObjectIds) that match any value in the provided array.
+  - **not_in_set**: Filters for ids (string values casted to ObjectIds) that do not match any value in the provided array.
+
 - **date**: Used for date fields.
   - **inRange**: Filters date fields within the specified range.
   - **greaterThan**: Filters date fields that are greater than the specified value.
