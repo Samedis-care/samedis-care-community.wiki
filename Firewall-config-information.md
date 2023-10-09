@@ -53,6 +53,11 @@ These domains are used by them (not documented by them, may change):
 - m.stripe.network
 - r.stripe.com
 
+#### Sentry
+
+We have a self-hosted [Sentry](https://sentry.io) instance for error reporting and performance monitoring. Allowlisting is optional.
+Domain: sentry.samedis.care
+
 #### Tutorials
 
 Our tutorials are self hosted and can be found at [tutorial.samedis.care](https://tutorial.samedis.care).
