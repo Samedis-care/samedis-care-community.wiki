@@ -31,15 +31,6 @@ www.samedis.care | Samedis.care home page and CMS host for the main application
 
 ### External/Optional Services
 
-#### ReCaptcha
-
-We use ReCaptcha to protect our Identity Management from registration spam. You need to allowlist this so users can register with our service.
-
-These domains are used by them:
-- www.google.com
-- www.gstatic.com
-- fonts.gstatic.com (optional)
-
 #### Stripe
 
 This is used for setting up billing. Allowlisting is only required for users responsible for managing billing.
