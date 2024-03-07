@@ -10,6 +10,7 @@ Welcome to the official Samedis.care Wiki! This documentation serves as a compre
 |    [API Gridfilter](https://github.com/Samedis-care/samedis-care-community/wiki/03---API-Gridfilter)    | Discover how to leverage grid filtering capabilities in our API to retrieve and filter data efficiently.|
 |        [API Paging](https://github.com/Samedis-care/samedis-care-community/wiki/04---API-Paging)        | Learn about implementing paging in our API to efficiently handle large datasets.                  |
 |      [API Versions](https://github.com/Samedis-care/samedis-care-community/wiki/05---API-Versions)      | Explore the different versions of our API and their respective upgrade guides.                     |
+|      [API Rate Limit](https://github.com/Samedis-care/samedis-care-community/wiki/06-API-Rate-Limits)      | Learn about rate limits.                     |
 | [Latest API Migration Guide](https://github.com/Samedis-care/samedis-care-community/wiki/API-Upgrade-Guide-(v4)) | Stay up to date with the latest API changes and ensure a smooth transition when upgrading to version 4. |
 
 We encourage you to explore these pages and familiarize yourself with our API documentation. If you have any questions or need further assistance, don't hesitate to reach out to our support team.
