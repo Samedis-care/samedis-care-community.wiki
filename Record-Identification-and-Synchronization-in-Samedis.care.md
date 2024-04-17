@@ -31,4 +31,4 @@ Once created, subsequent operations such as reading, updating, or deleting can b
 - Custom `external_id`: `https://sync.samedis.care/api/v4/tenants/your-tenant-id/staffs/via/external_id/123456`
 
 Further info can be found at
-[https://app.samedis.care/api-docs/v4/public/index.html#?route=get-/api/v4/tenants/-tenant_id-/staffs/-id-](API Documentation: Contacts & Employees)
+[API Documentation: Contacts & Employees](https://app.samedis.care/api-docs/v4/public/index.html#?route=get-/api/v4/tenants/-tenant_id-/staffs/-id-)
