@@ -2,11 +2,11 @@ At Samedis.care, records are primarily identified by a unique `id` in the BSON O
 
 Utilizing the `external_id` field eliminates the necessity of storing Samedis.care's `id` for local operations, facilitating smoother synchronization with your in-house system.
 
-### Implementation
+## Implementation
 
 To implement synchronization, replace the `id` value in the REST endpoint URL with the pattern `via/external_id/123456`, where `123456` represents the unique identifier in your local database.
 
-### Example
+## Example
 
 Let's consider the synchronization of Employee data. To create a new employee, perform a `POST` request to the endpoint `https://sync.samedis.care/api/v4/tenants/your-tenant-id/staffs`. Below is an example payload:
 
@@ -30,7 +30,7 @@ Once created, subsequent operations such as reading, updating, or deleting can b
 - Email address: `https://sync.samedis.care/api/v4/tenants/your-tenant-id/staffs/via/email/markus.muster@domain.local`
 - Custom `external_id`: `https://sync.samedis.care/api/v4/tenants/your-tenant-id/staffs/via/external_id/123456`
 
-### Further informations
+## Further informations
 
 - [API Documentation: Contacts & Employees](https://sync.samedis.care/api-docs/v4/public/index.html#?route=get-/api/v4/tenants/-tenant_id-/staffs/-id-)
 - [API Documentation: Device Data](https://sync.samedis.care/api-docs/v4/public/index.html#?route=get-/api/v4/tenants/-tenant_id-/inventories/-id-)
