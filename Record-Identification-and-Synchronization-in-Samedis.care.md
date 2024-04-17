@@ -2,7 +2,7 @@ At Samedis.care, records are primarily identified by a unique `id` in the BSON O
 
 Utilizing the `external_id` field eliminates the necessity of storing Samedis.care's `id` for local operations, facilitating smoother synchronization with your in-house system.
 
-#### Implementation
+### Implementation
 
 To implement synchronization, replace the `id` value in the REST endpoint URL with the pattern `via/external_id/123456`, where `123456` represents the unique identifier in your local database.
 
