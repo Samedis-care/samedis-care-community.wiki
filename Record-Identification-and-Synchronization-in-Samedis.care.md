@@ -30,5 +30,9 @@ Once created, subsequent operations such as reading, updating, or deleting can b
 - Email address: `https://sync.samedis.care/api/v4/tenants/your-tenant-id/staffs/via/email/markus.muster@domain.local`
 - Custom `external_id`: `https://sync.samedis.care/api/v4/tenants/your-tenant-id/staffs/via/external_id/123456`
 
-Further info can be found at
-[API Documentation: Contacts & Employees](https://app.samedis.care/api-docs/v4/public/index.html#?route=get-/api/v4/tenants/-tenant_id-/staffs/-id-)
+### Further information can be found at
+
+- [API Documentation: Contacts & Employees](https://sync.samedis.care/api-docs/v4/public/index.html#?route=get-/api/v4/tenants/-tenant_id-/staffs/-id-)
+- [API Documentation: Device Data](https://sync.samedis.care/api-docs/v4/public/index.html#?route=get-/api/v4/tenants/-tenant_id-/inventories/-id-)
+- [API Documentation: Requests](https://sync.samedis.care/api-docs/v4/public/index.html#?route=get-/api/v4/tenants/-tenant_id-/incidents/-id-)
+- [API Documentation: Tasks](https://sync.samedis.care/api-docs/v4/public/index.html#?route=get-/api/v4/tenants/-tenant_id-/issues/-id-)
