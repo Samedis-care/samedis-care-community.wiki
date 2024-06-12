@@ -12,13 +12,14 @@ Gridfilters support various filter types and conditions to constrain specific fi
 For the remaining filter types, the conditions depend on the field type specified in the `filterType` parameter:
 
 - **text**: Used for text-based fields.
-  - **in_set**: Filters text fields that match any value in the provided array.
-  - **not_in_set**: Filters text fields that do not match any value in the provided array.
-  - **contains**: Filters text fields that contain the specified value.
-  - **equals**: Filters text fields that are equal to the specified value.
-  - **endsWith**: Filters text fields that end with the specified value.
-  - **startsWith**: Filters text fields that start with the specified value.
-  - **notContains**: Filters text fields that do not contain the specified value.
+  - **in_set**: Filters text fields that match any value in the provided array (case-sensitive).
+  - **not_in_set**: Filters text fields that do not match any value in the provided array (case-sensitive).
+  - **contains**: Filters text fields that contain the specified value  (case-insensitive).
+  - **equals**: Filters text fields that are equal to the specified value  (case-sensitive).
+  - **notEqual**: Filters text fields that are equal to the specified value  (case-insensitive).
+  - **endsWith**: Filters text fields that end with the specified value (case-insensitive).
+  - **startsWith**: Filters text fields that start with the specified value (case-insensitive).
+  - **notContains**: Filters text fields that do not contain the specified value (case-insensitive).
 
 - **number**: Used for numerical fields.
   - **in_set**: Filters numerical fields that match any value in the provided array.
@@ -27,22 +28,34 @@ For the remaining filter types, the conditions depend on the field type specifie
   - **notEqual**: Filters numerical fields that are not equal to the specified value.
 
 - **object_id**: Used for ObjectId fields.
-  - **in_set**: Filters for ids (string values casted to ObjectIds) that match any value in the provided array.
-  - **not_in_set**: Filters for ids (string values casted to ObjectIds) that do not match any value in the provided array.
+  - **in_set**: Filters for ids that match any value in the provided array.
+  - **not_in_set**: Filters for ids that do not match any value in the provided array.
+  - **equals**: Filters for ids that are equal to the specified value.
+  - **notEqual**: Filters for ids that are equal to the specified value.
+  - **empty**: Filters for ids that empty.
+  - **notEmpty**: Filters for ids that are not empty.
 
 - **date**: Used for date fields.
+  - **equals**: Filters date fields to be on the same day (within start and end of day when applied to datetime values).
+  - **notEqual**: Filters date fields to be not on the same day (within start and end of day when applied to datetime values).
   - **inRange**: Filters date fields within the specified range.
   - **greaterThan**: Filters date fields that are greater than the specified value.
   - **lessThan**: Filters date fields that are less than the specified value.
 
 - **datetime**: Used for datetime fields.
+  - **equals**: Filters datetime fields to be on this exact date and time.
+  - **notEqual**: Filters datetime fields to be not on this exact date and time.
   - **inRange**: Filters datetime fields within the specified range.
   - **greaterThan**: Filters datetime fields that are greater than the specified value.
   - **lessThan**: Filters datetime fields that are less than the specified value.
 
 - **bool**: Used for boolean (true/false) fields.
   - **equals**: Filters boolean fields that are equal to the specified value.
-
+  - **notEquals**: Filters boolean fields that are not equal to the specified value.
+  - **beforeToday**: Filters date/datetime fields with a boolean expression to be before today.
+  - **afterToday**: Filters date/datetime fields with a boolean expression to be after today.
+  - **beforeNow**: Filters datetime fields with a boolean expression to be before now.
+  - **afterNow**: Filters datetime fields with a boolean expression to be after now.
 
 ## Operator
 The `operator` field determines how multiple conditions are combined.
