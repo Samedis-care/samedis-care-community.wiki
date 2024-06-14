@@ -25,8 +25,13 @@ For the remaining filter types, the conditions depend on the field type specifie
 - **number**: Used for numerical fields. Values provided as `filter` and optional `filterTo`. With any of these `type` options:
   - **inSet**: Filters numerical fields that match any value in the provided array.
   - **notInSet**: Filters numerical fields that do not match any value in the provided array.
-  - **inRange**: Filters numerical fields within the specified range.
+  - **inRange**: Filters numerical fields within the specified range (requires both `filter` and `filterTo`).
+  - **equals**: Filters numerical fields that are equal to the specified value.
   - **notEqual**: Filters numerical fields that are not equal to the specified value.
+  - **lessThan**: Filters numerical fields that are lower as the specified value.
+  - **lessThanOrEqual**: Filters numerical fields that are lower or equal to the specified value.
+  - **greaterThan**: Filters numerical fields that are greater as the specified value.
+  - **greaterThanOrEqual**: Filters numerical fields that are greater or equal to the specified value.
 
 - **object_id**: Used for ObjectId fields. Value provided as `filter`. With any of these `type` options:
   - **inSet**: Filters for ids that match any value in the provided array.
