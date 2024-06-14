@@ -8,7 +8,7 @@ Gridfilters support various filter types and conditions to constrain specific fi
 The following are the available filter types and their corresponding conditions:
 
 - **empty**: As `type` to filter fields that are empty or null (only `filterType` is required in conjunction but no value).
-- **not_empty**: As `type` to filter fields that are not empty or null (only `filterType` is required in conjunction but no value).
+- **notEmpty**: As `type` to filter fields that are not empty or null (only `filterType` is required in conjunction but no value).
 
 For the remaining filter types, the conditions depend on the field type specified in the `filterType` parameter:
 
