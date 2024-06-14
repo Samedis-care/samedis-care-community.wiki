@@ -4,16 +4,17 @@ Gridfilters are used to constrain specific fields on a response. They are passed
 
 ## Filter Types and Conditions
 
-Gridfilters support various filter types and conditions to constrain specific fields in the response. The following are the available filter types and their corresponding conditions:
+Gridfilters support various filter types and conditions to constrain specific fields in the response.
+The following are the available filter types and their corresponding conditions:
 
-- **empty**: Filters fields that are empty or null.
-- **not_empty**: Filters fields that are not empty or null.
+- **empty**: As `type` to filter fields that are empty or null (only `filterType` is required in conjunction but no value).
+- **not_empty**: As `type` to filter fields that are not empty or null (only `filterType` is required in conjunction but no value).
 
 For the remaining filter types, the conditions depend on the field type specified in the `filterType` parameter:
 
 - **text**: Used for text-based fields. Value provided as `filter`. With any of these `type` options:
-  - **in_set**: Filters text fields that match any value in the provided array (case-sensitive).
-  - **not_in_set**: Filters text fields that do not match any value in the provided array (case-sensitive).
+  - **inSet**: Filters text fields that match any value in the provided array (case-sensitive).
+  - **notInSet**: Filters text fields that do not match any value in the provided array (case-sensitive).
   - **contains**: Filters text fields that contain the specified value  (case-insensitive).
   - **equals**: Filters text fields that are equal to the specified value  (case-sensitive).
   - **notEqual**: Filters text fields that are equal to the specified value  (case-insensitive).
@@ -22,14 +23,14 @@ For the remaining filter types, the conditions depend on the field type specifie
   - **notContains**: Filters text fields that do not contain the specified value (case-insensitive).
 
 - **number**: Used for numerical fields. Values provided as `filter` and optional `filterTo`. With any of these `type` options:
-  - **in_set**: Filters numerical fields that match any value in the provided array.
-  - **not_in_set**: Filters numerical fields that do not match any value in the provided array.
+  - **inSet**: Filters numerical fields that match any value in the provided array.
+  - **notInSet**: Filters numerical fields that do not match any value in the provided array.
   - **inRange**: Filters numerical fields within the specified range.
   - **notEqual**: Filters numerical fields that are not equal to the specified value.
 
 - **object_id**: Used for ObjectId fields. Value provided as `filter`. With any of these `type` options:
-  - **in_set**: Filters for ids that match any value in the provided array.
-  - **not_in_set**: Filters for ids that do not match any value in the provided array.
+  - **inSet**: Filters for ids that match any value in the provided array.
+  - **notInSet**: Filters for ids that do not match any value in the provided array.
   - **equals**: Filters for ids that are equal to the specified value.
   - **notEqual**: Filters for ids that are equal to the specified value.
   - **empty**: Filters for ids that empty.
