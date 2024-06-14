@@ -69,7 +69,12 @@ To apply Gridfilters, you can include them as a query parameter in the API URL. 
 /api/v4/tenants/TENANT_ID/inventories?gridfilter={"updated_at":{"filterType":"date","type":"greaterThan","dateFrom":"2022-12-31T12:00:00.000Z"}}
 ```
 
-In this example, the `gridfilter` parameter is used to filter the `inventories` endpoint of the `TENANT_ID` tenant. The filter applied is based on the `updated_at` field, where the date is greater than "2022-12-31T12:00:00.000Z".
+In this example, the `gridfilter` parameter is used to filter the `inventories` endpoint of the `TENANT_ID` tenant. The filter applied is based on the `updated_at` field, where the date is greater than "2022-12-31T00:00:00.000Z" and lesser than "2022-12-31T23:59:59.000Z" (note the auto adjustment of the timestamp).
+
+To do the same with time precision use the **dateTime** filterType instead:
+```url
+/api/v4/tenants/TENANT_ID/inventories?gridfilter={"updated_at":{"filterType":"dateTime","type":"greaterThan","dateTimeFrom":"2022-12-31T08:30:00.000Z"}}
+```
 
 ## Example with usage of different filter types and conditions:
 
