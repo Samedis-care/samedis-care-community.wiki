@@ -21,6 +21,8 @@ For the remaining filter types, the conditions depend on the field type specifie
   - **endsWith**: Filters text fields that end with the specified value (case-insensitive).
   - **startsWith**: Filters text fields that start with the specified value (case-insensitive).
   - **notContains**: Filters text fields that do not contain the specified value (case-insensitive).
+  - **empty**: Filters for text fields that are empty.
+  - **notEmpty**: Filters for text fields that are not empty.
 
 - **number**: Used for numerical fields. Values provided as `filter` and optional `filterTo`. With any of these `type` options:
   - **inSet**: Filters numerical fields that match any value in the provided array.
