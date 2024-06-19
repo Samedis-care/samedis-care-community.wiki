@@ -38,7 +38,7 @@ For the remaining filter types, the conditions depend on the field type specifie
   - **notInSet**: Filters for ids that do not match any value in the provided array.
   - **equals**: Filters for ids that are equal to the specified value.
   - **notEqual**: Filters for ids that are equal to the specified value.
-  - **empty**: Filters for ids that empty.
+  - **empty**: Filters for ids that are empty.
   - **notEmpty**: Filters for ids that are not empty.
 
 - **date**: Used for date fields. UTC value provided as `dateFrom` and optional `dateTo` (will accept timestamps but will automatically convert them to beginning or end of the day to allow filtering on datetime fields). With any of these `type` options:
