@@ -54,24 +54,6 @@ Domain: sentry.samedis.care
 Our tutorials are self hosted and can be found at [tutorial.samedis.care](https://tutorial.samedis.care).
 Allowlisting is optional, but recommended.
 
-#### Livechat
-
-Our Livechat is hosted by Hubspot. Allowlisting is optional. List of domains to access the live chat support:
-
-- [support.samedis.care](https://support.samedis.care/en/support)
-- www.samedis.care
-- kitchensink.samedis.care
-- Hubspot domains (not documented by them, may change)
-  - api-eu1.hubspot.com
-  - app-eu1.hubspot.com
-  - forms-eu1.hscollectedforms.net
-  - js-eu1.hs-analytics.net
-  - js-eu1.hs-banner.com
-  - js-eu1.hscollectedforms.net
-  - js-eu1.hs-scripts.com
-  - js-eu1.usemessages.com
-  - static.hsappstatic.net
-
 #### Business Intelligence MongoDB Charts
 
 We're using MongoDB Charts for our business intelligence portal. Allowlisting is required when bi.samedis.care is being used.
