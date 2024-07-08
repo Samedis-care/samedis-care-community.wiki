@@ -54,14 +54,6 @@ Domain: sentry.samedis.care
 Our tutorials are self hosted and can be found at [tutorial.samedis.care](https://tutorial.samedis.care).
 Allowlisting is optional, but recommended.
 
-#### Business Intelligence MongoDB Charts
-
-We're using MongoDB Charts for our business intelligence portal. Allowlisting is required when bi.samedis.care is being used.
-These domains are used by them (not documented by them, may change):
-- charts.mongodb.com
-- compass-maps.mongodb.com
-- us-east-1.aws.data.mongodb-api.com
-
 #### Business Intelligence PowerBI
 
 Some custom reports use PowerBI. Allowlisting is probably not needed (unless you use one of them).
