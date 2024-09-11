@@ -15,9 +15,11 @@ For the remaining filter types, the conditions depend on the field type specifie
 - **text**: Used for text-based fields. Value provided as `filter`. With any of these `type` options:
   - **inSet**: Filters text fields that match any value in the provided array (case-sensitive).
   - **notInSet**: Filters text fields that do not match any value in the provided array (case-sensitive).
-  - **contains**: Filters text fields that contain the specified value  (case-insensitive).
-  - **equals**: Filters text fields that are equal to the specified value  (case-sensitive).
-  - **notEqual**: Filters text fields that are equal to the specified value  (case-insensitive).
+  - **contains**: Filters text fields that contain the specified value (case-insensitive).
+  - **matches**: Filters text fields that are matching the specified value (case-insensitive).
+  - **not_matches**: Filters text fields that are not matching the specified value (case-insensitive).
+  - **equals**: Filters text fields that are equal to the specified value (case-sensitive).
+  - **notEqual**: Filters text fields that are not equal to the specified value (case-sensitive).
   - **endsWith**: Filters text fields that end with the specified value (case-insensitive).
   - **startsWith**: Filters text fields that start with the specified value (case-insensitive).
   - **notContains**: Filters text fields that do not contain the specified value (case-insensitive).
