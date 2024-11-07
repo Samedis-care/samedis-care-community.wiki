@@ -54,13 +54,13 @@ Domain: sentry.samedis.care
 Our tutorials are self hosted and can be found at [tutorial.samedis.care](https://tutorial.samedis.care).
 Allowlisting is optional, but recommended.
 
-#### Google Maps
+#### Google Maps (optional)
 
 Some of our reports use Google Maps to visualize location data.
 
 See https://developers.google.com/maps/documentation/javascript/content-security-policy#allowlist_csp for a list of domains used by them.
 
-#### Business Intelligence PowerBI
+#### Business Intelligence PowerBI (optional)
 
 Some custom reports use PowerBI. Allowlisting is probably not needed (unless you use one of them).
 
