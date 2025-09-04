@@ -20,9 +20,6 @@ Domain | Notes
 ------ | -------
 app.samedis.care | Main application
 my.samedis.care | End user portal
-bi.samedis.care | Business intelligence
-mdm.samedis.care | Master Data Management for manufacturers
-enterprise.samedis.care | Enterprise portal for service partners
 samedis-care-master.s3.eu-central-1.amazonaws.com | Samedis.care images and documents
 ident.services | Identity Management for samedis.care
 identity-management-master.s3.eu-central-1.amazonaws.com | Identity Management images and documents
