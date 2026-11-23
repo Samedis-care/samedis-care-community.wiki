@@ -1,69 +1,71 @@
-# Firewall config information
+# Firewall configuration
 
-This document provides essential information regarding the firewall configuration for our web app.
+**For IT departments:** Samedis.care is a web application (SaaS). Nothing is installed on your servers or clients, and Samedis.care never needs inbound access, VPN or remote access to your network. All you need to do is allow **outbound HTTPS (TCP 443)** to the domains below.
 
-## IPs
+> **Good to know**
+> - **Allowlist by domain, not by IP.** Samedis.care has no static IP range. Our IPs can change without notice.
+> - **HTTP is redirected.** Requests on TCP 80 are redirected to HTTPS. All connections use TLS 1.3.
+> - **Emails** are sent from `samedis.care` and `ident.services`. Please allow these senders in your spam filter.
+> - **Restricting access to your networks** (optional): on request, Samedis.care can limit access to your facility to specific IP ranges of your organisation. We explicitly do not recommend this.
 
-We don’t document the IPs we use, since we don’t have a static IP range. The IPs used by our services can vary based on location and are subject to change without notice.
+---
 
-## Emails
+## 1. Samedis.care
 
-We send emails from the following domains:
-- ident.services
-- samedis.care
+### Required
 
-## Web application
+These domains are needed for Samedis.care to work.
 
-All of the following domains are used to serve essential web content using HTTPS (port TCP/443). When accessing them using HTTP (port TCP/80) you'll be redirected to HTTPS. Allowlisting is required.
+| Domain | Purpose |
+|---|---|
+| `app.samedis.care` | Main application |
+| `my.samedis.care` | End-user portal |
+| `ident.services` | Identity management (sign-in) |
+| `www.samedis.care` | Website and content for the application |
+| `samedis-care-master.s3.eu-central-1.amazonaws.com` | Images and documents |
+| `identity-management-master.s3.eu-central-1.amazonaws.com` | Identity management images and documents |
 
-Domain | Notes
------- | -------
-app.samedis.care | Main application
-my.samedis.care | End user portal
-samedis-care-master.s3.eu-central-1.amazonaws.com | Samedis.care images and documents
-ident.services | Identity Management for samedis.care
-identity-management-master.s3.eu-central-1.amazonaws.com | Identity Management images and documents
-www.samedis.care | Samedis.care home page and CMS host for the main application
+### Recommended
 
+| Domain | Purpose |
+|---|---|
+| `tutorial.samedis.care` | Documentation and user guides |
+| `status.samedis.care` | Current service status |
 
-### External/Optional Services
+Video tutorials are available on our YouTube channel: [youtube.com/@samedis-care](https://www.youtube.com/@samedis-care). Watching them requires access to YouTube.
 
-#### Stripe
+---
 
-This is used for setting up billing. Allowlisting is only required for users responsible for managing billing.
+## 2. Optional third-party services
 
-These domains are used by them (not documented by them, may change):
-- hooks.stripe.com
-- api.stripe.com
-- js.stripe.com
-- merchant-ui-api.stripe.com
-- m.stripe.com
-- m.stripe.network
-- r.stripe.com
+Only needed if the feature is used. The providers do not officially document these domains, so they may change.
 
-#### Sentry
+### Stripe – billing
 
-We have a self-hosted [Sentry](https://sentry.io) instance for error reporting and performance monitoring. Allowlisting is optional.
-Domain: sentry.samedis.care
+Only needed for the users who manage billing and subscriptions.
 
-#### Tutorials
+| Domain |
+|---|
+| `api.stripe.com` |
+| `js.stripe.com` |
+| `hooks.stripe.com` |
+| `merchant-ui-api.stripe.com` |
+| `m.stripe.com` |
+| `m.stripe.network` |
+| `r.stripe.com` |
 
-Our tutorials are self hosted and can be found at [tutorial.samedis.care](https://tutorial.samedis.care).
-Allowlisting is optional, but recommended.
+### Power BI – custom reports
 
-#### Google Maps (optional)
+Only needed if your organisation uses custom Power BI reports.
 
-Some of our reports use Google Maps to visualize location data.
+| Domain |
+|---|
+| `app.powerbi.com` |
+| `appsource.powerbi.com` |
+| `content.powerapps.com` |
+| `pbipweu2-westeurope.pbidedicated.windows.net` |
+| `pbivisuals.powerbi.com` |
 
-See https://developers.google.com/maps/documentation/javascript/content-security-policy#allowlist_csp for a list of domains used by them.
+---
 
-#### Business Intelligence PowerBI (optional)
-
-Some custom reports use PowerBI. Allowlisting is probably not needed (unless you use one of them).
-
-These domains are used by them (not documented by them, may change):
-- app.powerbi.com
-- appsource.powerbi.com
-- content.powerapps.com
-- pbipweu2-westeurope.pbidedicated.windows.net
-- pbivisuals.powerbi.com
+Questions? Contact **support@samedis.care**.
